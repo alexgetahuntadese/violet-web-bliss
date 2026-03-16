@@ -72,6 +72,8 @@ const getQuestionsForSubject = (subject: string, chapter: string, difficulty: st
         'english': grade10EnglishQuestions,
         'civic education': grade10CivicsQuestions,
         'civics': grade10CivicsQuestions,
+        'geography': grade10GeographyQuestions,
+        'economics': grade10EconomicsQuestions,
       };
       
       const subjectQuestions = grade10DataMap[subjectLower];

@@ -612,6 +612,8 @@ const ChaptersPage = () => {
         'Chemistry': grade10ChemistryQuestions,
         'English': grade10EnglishQuestions,
         'Civic Education': grade10CivicsQuestions,
+        'Geography': grade10GeographyQuestions,
+        'Economics': grade10EconomicsQuestions,
       };
 
       const questionData = grade10QuestionSets[decodedSubject];
