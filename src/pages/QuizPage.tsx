@@ -23,6 +23,8 @@ import { grade10PhysicsQuestions } from '@/data/grade10PhysicsQuestions';
 import { grade10ChemistryQuestions } from '@/data/grade10ChemistryQuestions';
 import { grade10EnglishQuestions } from '@/data/grade10EnglishQuestions';
 import { grade10CivicsQuestions } from '@/data/grade10CivicsQuestions';
+import { grade10GeographyQuestions } from '@/data/grade10GeographyQuestions';
+import { grade10EconomicsQuestions } from '@/data/grade10EconomicsQuestions';
 
 import QuestionCard from '@/components/QuestionCard';
 import Results from '@/components/Results';
@@ -70,6 +72,8 @@ const getQuestionsForSubject = (subject: string, chapter: string, difficulty: st
         'english': grade10EnglishQuestions,
         'civic education': grade10CivicsQuestions,
         'civics': grade10CivicsQuestions,
+        'geography': grade10GeographyQuestions,
+        'economics': grade10EconomicsQuestions,
       };
       
       const subjectQuestions = grade10DataMap[subjectLower];
